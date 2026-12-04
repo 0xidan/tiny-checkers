@@ -1,2 +1,127 @@
-import lzma,base64
-exec(lzma.decompress(base64.b85decode(b'''{Wp48S^xk9=GL@E0stWa8~^|S5YJf5;2k&%6I}o_n@VT6Qap3u7A1{kZWDb80fboG$}f8>MFp2(x^<$jiZ0)L&nXN18CDmLU^9yEwb8uCI68Jzm{6~*{?K8m=3@V<$)IEpJ|nm!=WBGu*6%`;&KVuJ^F1Fq7X4?$yyG&e>lW~B5y?H%xu|Y09o#HrLvq^qV7{X?CWN|<3+X5Oxdj(y>IXhKhTvsuBi-J8>O^d1>rkUE3zx~sAJ+Rx><wc6INt`JRvBDvlcL(H4Ly#I+LvD=(qw4lXgY!|Rlt%qXj4K={>p}shPJ})ANRbE18bEzqUz3O;18X5Ryj2=M7Kt9pp#Jby?DiIU?_`_LdNI*df!wF3V(Q!e;Y@&%D-ta>7bY4u1(w|Gp~vJn?pW^Xh$;Nsu;j#;;dDS85LEL1$mv7*nkaPE!KFP$qvcPx{kZc@*+YOTJy%}9^fDpAlR+l9u^bEbCv{Foh=`$`gg~tHi^uL3+K{5iDA!w;v<|VH;HKWCre0kQMEDyXO<{679&`^04w9=86#;+Je7(-_~MVq#&&NoS%J(DzwQ0hnXQj;sukz@5l$Iv@^%V?bqBh*cHnsZ-x3K<6{c526G+X~e*}f#qlvS|N7*FI#db^a`sgpXc8<LKXEXIO2NEEBpC9wW_EsIvegB@D(D<{s0LlAG2{QIzbP^nV{nl5pPW8in#vKDC^JO@ZwJ^L@&Sl-FX$N^{;qXa~6S%;Ddd1%4t%A`A2wha4NEr*m-Tcm%RGJER08?X!Fh_(Dg?+o|g&2)S?9TCpIqe*5mR@#wB;_>~<D?#XceJ+r%C=YkBb!a{Kk#I-${m%DS~o>mC$Jk)e65FLmY_L-@8S^Kjm|m~XiLC4J4jXVcp7dL7hQ_bEb)H8wpORfDA7E=>@DB0fl1pvrgN;e!GA9pC2Piy@x6}ys){Z^-i)$?fT>p+D1?&Swf)t+N&RzX7gK1(Et|`J?5<uJ4nL1z`yoV97d`hS;dQHH`Fw`gH;1rf=TR@)QR8^k+ZV&s-mOMS)whKLh;k44jU-lo(wQ{Hm^tJOx8~ZJJ0a(ThrP=GaDf+GQ9A~+imYS!)NbCB?#D@Md@XpPT$<OeC1p8!Bld&}U(1aGH5_Bq)4oQ<)shmU%sV7M#KcdXLoz6_#t-A<cRPU${Lyl=Unh~)_!Ub^Kb$R<s)b%(BIV9)J(;-+fWO>}cT~Rys79Igxoj${W&wAoCP1uaXCgvpi->~=b$+V-Nxu_u_Wz({wd3sXAkjT`f9PU#AJ&gxwk<VT+0u=G)Nf2voj<+!7@nTAgDLsGC~KS~1ywSEcn{I){?MfaoH0g-t-3Uivd;*Qf60kTE&g17j?!>XGpIH&n8A0;LYl_JY6peK>~T^g#}aut9ziEKs<Yy%wvS&jtT48d4xb9Kr;&;cX>npI$&A%|hLp^_@cO5wR-%@z5c7+@;r))|k;DWCpANK^)U4}oDtIJ*>n6(FSL1#nBLqcOa#5k?168W88s0XEJ7(e7puw%-$_Q4`^OTi-lN{Igo>^c(lvy4oj(t|5(O1N!Xc5cEpw=5128t=-;0Ux+FnDuRroMvXih-#BxK5tsaF$qDs>|*XJ(cP8tG}32N$~$$^sEj{f_f63-}Tf!uL+X#PuU|T;AFo$0aVVBXRzqF)y*nD=}vY*+11a~tFbqGe&=L7M!-ws3HA4uXKagxqhVonR;_J=orK3_i#)*l*il4oW<qw1pY6+fSA2y)j+z8Ic=W%uI9ygR;T&gR%&Cj?zMG6>a?uC(`IVB4imllk)SMl%{@L1Mn%x`n8@V4Qp`_tEnV2?`hxN$k6Rg)PEaBX`YbPC>{GdUK7a#)77AW{xks9NxqP78GlcD>0(d?h^kqBmgUC%l^GTEC}M_qPydP4i)>?tqPX7a~)Jlz5pd`^&0(NVqA;b2u%WMgp2F9D;T#1tC#df$5d%&mz~<v8&_6!(IY>)nM0oHxaWYMhHzdPr^i9V=c8y=E;02-ho_W$+$exi(XfyX%f2_bbcnJ)Suag~&|sOezA!_kgRcAM$56CKEaI>EXKZgh*}iKcRB$@Sqc}!~;olS^bp4X^D8NeK{!ei}tGOSrHMgbUWR#`w8@y0e~VwXK7rV0u|_rc!?DF*IZ*XH$d1pMq=8N7fj{+V)d+fSl^S#q8hrG<xr$~tU1Qeku*lg`S2~UfQ3{223eQZKGeZ$+;x_eS`4L*+0Bxxpp4_dHe7x5Y%|Z5nktuIJbe@8$Q8W))^XuxWxh@827$>@&OHQhrDh6J+jhF5>j+slrZo%B&K&hU3qC-x4KW>Z1s1GrWO@Rx;TzQK5z+Qm3PA|=50rTHDbcZBU*9v>0xVOb!`U|uIvCA&j5TA5TSf&0Q20l!EoUOZ);kUf6b<)Fm~fh~pPpQD&=vA3Bc>q&B;?MWvD={+@YJfJ<}=LHua;+->IzZ7t8x66uFumOj;C7p;|cxec)w9(U-L&W6u^UQ%qnqTh}rmfOd;QH@1WNJ?yHi?upFH)X@~h9za-)E@WX=jh$PjoMaX+itaZ+z4+>B&$_!~8{gBPK9V^&VA~t@JmWSmDM<}NbN89gtYi&cax|XB5UxF)VYlAd4AFjkFwcZ0~($>G8t=;W!aOyAqp0=9TeZR>essq!r-`a4ZjM#;AVi8wORe_7j;XfB!nwg#Z1a&ge4n~|WDtvBnH?$Eg0xVVb+WqURNm_O?)Zi)8BI`9UTbFXJno+h!#7wBYA@JzRBAIvNt;jX1&LfW<pjk?Mk%?G#lMTuQcY4a)HGRGrB-qsD3KTx3qeyV)T;etGt*?+CA6;brbe6_h40~1>XpsnGUGsXICRx$epq_Mp`$!FmCocwhZWJx{vR~W~Y4t8$Lr@Ap?c#n*W*M*ctfSc4q#OOUQ5_)4L{mIVX>cqSYV2&|+p-Y_y3;<z<Czd1sj*BOtL=y|D((s`4?d>`tw0&S80>8{%|7Bktom*Lovm3fBGDw4c>|=#^xchumN#RM(=10tWyy>`WAUA8&U^QefuNgc@4&<#Lh(_Jf**?>krooklEDfEVe`@Z-R#tstJh{hG}vf4UNUpQp1cUzuO~e;ZP}5dcB$d?R~uoTnlr6UERs2Oi@=@XSRbm&P!9*{dyfV&sI@c6Jut+19&Zmo9(gFW_Z0H@fn`GZwT#8M3L`S{`Y=H59#7hHgGr{sYDSSR-d@1CN9#~W*N8go@c+RJV@P*@v5unqw`$73CyY1tvh-XR2M}kQe_}*lbEUas^Md*owe>5Y$!OEP-2Rpr#~OZue{R}*iOmtMq<$^vU*O?9@I1%XNP=p1Yx-e2FAwmhZABNiborSG+9Wg@a!3w08Lh2+#3#)K-Tz&zx|wtydQ88LaZl^<Y<Y8#hlbX4zO_bYe;3N@Gddi+G_M_}2-W4UZDCp<oT(@n35?dREW$-@9c;deiktYx8EiV7T%}~i=VPeh$WD@mrZgffQ(tCS=ni2J)Afn^X$R{<Igt$PifS69vhVj%Yz|u7m<N-CCYI*Vl-cskVhNLmP)13S`T0PuKprmKLUn*q8dGj<hvP5WrhxaCOc^GTYiQ>L1S`KT1+%SX@anc8F8puxL=A5*Um(V^eZ|aB#VV7<EnriGRqY~&+CP}LjDYf1&GZs2@R5vX*yH89%IbT*!*~Dywmko%>tP7s00FNSxjFy<l5{zZvBYQl0ssI200dcD''')))
+import json,os,sys
+import urllib.request as U
+ENV=os.environ.get("MAKEFUN_ENV_URL")or(""if __name__!="__main__"else sys.exit())
+FR=lambda i:((i%4)*2+(i//4)%2,i//4)
+IDX=lambda f,r:r*4+f//2
+NEI=[];JMP=[]
+for i in range(32):
+ f,r=FR(i);ns=[];js=[]
+ for df,dr in((-1,-1),(1,-1),(-1,1),(1,1)):
+  f1,r1,f2,r2=f+df,r+dr,f+2*df,r+2*dr
+  ns.append(IDX(f1,r1)if 0<=f1<8 and 0<=r1<8 else -1)
+  js.append((IDX(f1,r1),IDX(f2,r2))if 0<=f2<8 and 0<=r2<8 else None)
+ NEI.append(ns);JMP.append(js)
+PM=[0,100,300,-100,-300]
+MAN=[4,4,4,4,2,6,6,2,6,10,10,6,8,12,12,8,10,14,14,10,12,16,16,12,14,18,18,14,0,24,24,0]
+KNG=[0,2,2,0,2,6,6,2,2,6,8,2,2,8,8,2,2,8,8,2,2,6,8,2,2,6,6,2,0,2,2,0]
+def ev(B):
+ s=0
+ for i,p in enumerate(B):
+  if p:s+=PM[p]+(MAN[i]if p==1 else KNG[i]if p==2 else-MAN[31-i]if p==3 else-KNG[31-i])
+ return s
+def jumps(B,i,p,path,caps,out):
+ fwd=(2,3)if p==1 else(0,1)if p==3 else(0,1,2,3);grew=False
+ for d in fwd:
+  j=JMP[i][d]
+  if not j:continue
+  mid,land=j;q=B[mid]
+  if q and(q<3)!=(p<3)and not B[land]:
+   B[i]=0;B[mid]=0;B[land]=p
+   if(p==1 and land>=28)or(p==3 and land<4):out.append((path+[land],caps+[mid]))
+   else:jumps(B,land,p,path+[land],caps+[mid],out)
+   grew=True;B[i]=p;B[mid]=q;B[land]=0
+ if not grew and caps:out.append((path,caps))
+def gen(B,side):
+ mine=(1,2)if side else(3,4);caps=[]
+ for i,p in enumerate(B):
+  if p in mine:jumps(B,i,p,[i],[],caps)
+ if caps:return caps
+ out=[]
+ for i,p in enumerate(B):
+  if p in mine:
+   for d in((2,3)if p==1 else(0,1)if p==3 else(0,1,2,3)):
+    t=NEI[i][d]
+    if t>=0 and not B[t]:out.append(([i,t],[]))
+ return out
+def apply(B,mv):
+ path,caps=mv;B=B[:];p=B[path[0]];B[path[0]]=0
+ for c in caps:B[c]=0
+ last=path[-1]
+ if p==1 and last>=28:p=2
+ elif p==3 and last<4:p=4
+ B[last]=p;return B
+MATE=100000;nodes=0;BUDGET=1800;TT={}
+def search(B,side,d,a,b,ply,nc):
+ global nodes
+ if nc>=40:return 0
+ ms=gen(B,side)
+ if not ms:return -MATE+ply
+ if d<=0 and not ms[0][1]:
+  v=ev(B);return v if side else -v
+ nodes+=1
+ if nodes>BUDGET:raise TimeoutError
+ if d<=0:
+  ms.sort(key=lambda mv:-sum(abs(PM[B[c]])for c in mv[1]))
+  best=-10**9
+  for mv in ms:
+   v=-search(apply(B,mv),not side,0,-b,-a,ply+1,0)
+   if v>best:best=v
+   if v>a:a=v
+   if a>=b:break
+  return best
+ key=(bytes(B),side);ent=TT.get(key);tm=None
+ if ent:
+  ed,ef,evl,tm=ent
+  if ed>=d:
+   if ef==0:return evl
+   if ef==1:a=max(a,evl)
+   else:b=min(b,evl)
+   if a>=b:return evl
+ ms.sort(key=lambda mv:(mv==tm,sum(abs(PM[B[c]])for c in mv[1])),reverse=True)
+ best=-10**9;bmv=None;a0=a
+ for mv in ms:
+  v=-search(apply(B,mv),not side,d-1,-b,-a,ply+1,0 if mv[1]else nc+1)
+  if v>best:best,bmv=v,mv
+  if v>a:a=v
+  if a>=b:break
+ TT[key]=(d,2 if best<=a0 else 1 if best>=b else 0,best,bmv)
+ return best
+def sqidx(n):return IDX("abcdefgh".index(n[0]),int(n[1])-1)
+def choose(pos,legal):
+ global nodes
+ parts=pos.split();B=[0]*32
+ for i,ch in enumerate(parts[0]):B[i]=".bBwW".index(ch)
+ side=parts[1]=="b";nc=int(parts[2]);root=[]
+ for s in legal:
+  path=[sqidx(s[j:j+2])for j in range(0,len(s),2)];caps=[]
+  for x,y in zip(path,path[1:]):
+   fx,rx=FR(x);fy,ry=FR(y)
+   if abs(fy-fx)==2:caps.append(IDX((fx+fy)//2,(rx+ry)//2))
+  root.append((s,(path,caps)))
+ if not root:return legal[0]
+ if len(root)==1:return root[0][0]
+ TT.clear();bs,bv=root[0][0],-10**9;d=1;nodes=0
+ try:
+  while d<=24:
+   cs,cv=bs,-10**9
+   for s,mv in root:
+    v=-search(apply(B,mv),not side,d-1,-10**9,10**9,1,0 if mv[1]else nc+1)
+    if v>cv:cv,cs=v,s
+   bs,bv=cs,cv;d+=1
+   if nodes>BUDGET*0.6:break
+ except TimeoutError:pass
+ return bs
+def post(path,body):
+ q=U.Request(ENV+path,data=json.dumps(body).encode(),headers={"content-type":"application/json"})
+ try:
+  with U.urlopen(q)as res:return json.load(res)
+ except Exception as e:sys.exit(str(e))
+if __name__=="__main__":
+ while True:
+  g=post("/game",{})
+  if g["status"]=="done":break
+  while g["status"]=="your_move":
+   cl=g.get("clock_left_ms")or 360000
+   BUDGET=max(500,min(2500,int(cl/1000*6)))
+   g=post("/move",{"game":g["game"],"move":choose(g["position"],g["legal_moves"])})
+ print(g.get('wins'),g.get('draws'),g.get('losses'))
