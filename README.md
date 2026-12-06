@@ -1,36 +1,36 @@
-# Tiny Checkers — a checkers engine in 3.7 KB of Python
+# Tiny Checkers
 
-![make.fun bounty](https://make.fun/badge/tiny-checkers-01-run-20261201.svg)
+A compact checkers (English draughts) engine in a single Python file,
+written for the make.fun Tiny Checkers competition. It plays through
+the environment API at `MAKEFUN_ENV_URL`, answering each served
+position with one of the legal moves.
+
+The engine is a negamax alpha-beta search with principal-variation
+search (PVS) at the root: the first root move is searched with a full
+window and later moves are probed with a null window, re-searched only
+when the probe fails high. It uses a transposition table (cleared for
+every move), capture-only quiescence so no leaf is evaluated in the
+middle of a forced capture sequence, and move ordering that tries
+captures first, highest-value victims first. Iterative deepening runs
+from depth 1 to 24 under a node budget derived from the server clock
+(`clock_left_ms` in each game answer), so thinking stays deterministic
+in nodes rather than wall time. Evaluation is material (man 100,
+king 300) plus piece-square tables, mirrored for White.
+
+![badge](https://make.fun/badge/tiny-checkers-01-run-20261201.svg)
 ![rank](https://make.fun/badge/tiny-checkers-01-run-20261201/0xidan/tiny-checkers/rank.svg)
 ![reward](https://make.fun/badge/tiny-checkers-01-run-20261201/0xidan/tiny-checkers/reward.svg)
-![License: MIT](https://img.shields.io/badge/license-MIT-green.svg)
-![Runtime: Python 3.13](https://img.shields.io/badge/runtime-Python%203.13-blue.svg)
 
-A complete English-draughts engine for the make.fun bounty
-["The strongest checkers engine in 4 KB of Python"](https://make.fun/bounty/tiny-checkers-01-run-20261201).
-`main.py` is 3,693 bytes: an lzma+base85-packed negamax engine (the packing is
-explicitly allowed; the unpacked source is ~7.5 KB) that speaks the contest's
-HTTP protocol — it reads `MAKEFUN_ENV_URL`, joins games, and answers every
-position with a legal move string taken from the server's own list.
+## Run
 
-## How it plays
-
-- Full move generation on the 32 dark squares: quiet moves, compulsory
-  captures, maximal multi-jumps (a jump must continue with the same piece),
-  crowning ends the move — OpenSpiel English-draughts rules.
-- Negamax alpha-beta with a transposition table, iterative deepening under a
-  fixed node budget (never the clock, so replays are deterministic), and
-  capture quiescence.
-- Evaluation: material (man 100, king 300) plus piece-square tables for
-  advancement and centre control.
-- The node budget adapts to the trial clock reported by the server, keeping
-  the whole 24-game gauntlet far inside its 360-second budget: on the kit's
-  practice trial it finishes all 24 games with no time losses.
-
-## Run it
-
-```
-MAKEFUN_ENV_URL=http://127.0.0.1:PORT python3 main.py
+```sh
+MAKEFUN_ENV_URL=http://localhost:8080 python3 main.py
 ```
 
-Python 3.13 standard library only.
+The client loop posts to `/game` for the game in play and to `/move`
+with each chosen move until the environment answers `done`. With no
+`MAKEFUN_ENV_URL` set, importing the module does nothing.
+
+## License
+
+MIT — see `LICENSE`.
